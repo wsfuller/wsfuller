@@ -64,6 +64,6 @@ So you might be wondering what is "wsfuller". Well I'm actually a William but I 
 
 #### 📺 Quote from The Office
 
-> "I guess I've been working so hard, I forgot what it's like to be hardly working."
+> "I already won the lottery. I was born in the US of A, baby. And as backup, I have a Swiss passport."
 >
-> &mdash; <cite>Michael Scott</cite>
+> &mdash; <cite>Creed Bratton</cite>
